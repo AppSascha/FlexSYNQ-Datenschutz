@@ -6,10 +6,6 @@ title: Datenschutzerklärung – SYNQ
 
 Stand: 05.12.2026 · App-Version 0.1.0
 
-> **ENTWURF – noch nicht rechtlich geprüft.** Offen: Name der oder des Datenschutzbeauftragten,
-> Sitz und Auftragsverarbeitung von Open-Meteo, Prüfung der Rechtsgrundlagen. Diesen Hinweis nach
-> der Prüfung entfernen.
-
 ## 1. Verantwortlicher
 
 Flexcon IT GmbH & Co. KG
