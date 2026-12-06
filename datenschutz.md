@@ -4,7 +4,7 @@ title: Datenschutzerklärung – SYNQ
 
 # Datenschutzerklärung – SYNQ (iPhone)
 
-Stand: 05.12.2026 · App-Version 0.1.0
+Stand: 06.12.2026 · App-Version 0.1.0 (Build 8)
 
 ## 1. Verantwortlicher
 
@@ -20,8 +20,10 @@ Datenschutzbeauftragte oder Datenschutzbeauftragter: *[noch ergänzen]*
 SYNQ gibt Wellness-Vorschläge für Schlaf, Bewegung und Alltag. Die App stellt keine Diagnosen und
 ersetzt keine ärztliche Beratung. Der Coach ist eine KI-Funktion und kein Arzt.
 
-In der aktuellen Version (Prototyp, Test über TestFlight) betreibt der Anbieter keinen eigenen
-Server für SYNQ. Es gibt kein Benutzerkonto beim Anbieter. Deine Daten bleiben auf deinem Gerät.
+**Deine Gesundheitsdaten bleiben auf deinem Gerät.** Ein Konto auf unserem Server ist freiwillig.
+Wenn du dich mit Apple anmeldest, speichert der Server nur dein Profil (Name, Punkte, Serie) und keine
+Werte aus Apple Health. Ohne Anmeldung nutzt du SYNQ vollständig lokal.
+
 Die App enthält keine Werbung, kein Tracking und keine Analyse- oder Absturz-Dienste von
 Drittanbietern. Der Anbieter kann über Apple App Analytics nur zusammengefasste, nicht auf einzelne
 Personen bezogene Statistiken einsehen, und nur, wenn du in iOS der Weitergabe von Analysedaten
@@ -29,76 +31,142 @@ zugestimmt hast.
 
 ## 3. Was die App auf deinem Gerät verarbeitet
 
-- **Apple Health (nur lesen):** Schlaf, Schritte, Ruhepuls und die Aktivitätsringe
-  (Bewegen in kcal, Training in Minuten, Stehen in Stunden, jeweils mit deinen Zielen aus der
-  Fitness-App). Daraus berechnet die App deinen Akku-Wert, die Tagesübersicht, den Verlauf der
-  letzten 14 Tage, die Herausforderungen und die Auswahl der Aufgaben. Auf Wunsch leitet sie aus
-  deinen Schlafdaten deine üblichen Zeiten zum Aufstehen und Schlafengehen ab. SYNQ schreibt nichts
-  in Apple Health. Die Rohdaten bleiben in Apple Health. Die App hält sie nur zur Anzeige im
+- **Apple Health (nur lesen):** Schlaf und Schlafphasen, Schritte, Ruhepuls, Herzfrequenzvariabilität,
+  Atemfrequenz, Sauerstoffsättigung, Handgelenk-Temperatur im Schlaf, Workouts (Beginn und Dauer, nicht
+  Strecke oder Standort), Zeit im Tageslicht, Treppenstockwerke, die Aktivitätsringe mit deinen Zielen
+  und, wenn du es freigibst, EKG-Messungen deiner Apple Watch. Vom EKG liest die App nur den Zeitpunkt
+  und die Einstufung von Apple (zum Beispiel „Sinusrhythmus“), niemals die Kurve. SYNQ bewertet das
+  Ergebnis nicht und löst keine Warnung aus. Daraus berechnet die App deinen Akku-Wert, die
+  Tagesübersicht, den Verlauf der letzten 14 Tage, die Herausforderungen und die Auswahl der Aufgaben.
+  Das EKG fließt in keine Berechnung ein und wird nur im Verlauf angezeigt. Auf Wunsch leitet die App
+  aus deinen Schlafdaten deine üblichen Zeiten zum Aufstehen und Schlafengehen ab. SYNQ schreibt
+  nichts in Apple Health. Die Rohdaten bleiben in Apple Health. Die App hält sie nur zur Anzeige im
   Arbeitsspeicher und überträgt sie weder an den Anbieter noch an Dritte. Du kannst den Zugriff
-  jederzeit in den iOS-Einstellungen (Gesundheit › Datenzugriff & Geräte) ändern.
-- **Angaben im Profil:** Vorname, Kontoart (Privat oder Business), gewählte Unverträglichkeiten
-  (Laktose, Gluten, Fruktose, Nüsse), Zeiten zum Aufstehen und Schlafengehen, Einstellungen
-  (zum Beispiel Darstellung), Punkte (XP), Serie, die heute erledigten Aufgaben und
+  jederzeit in den iOS-Einstellungen (Gesundheit › Datenzugriff & Geräte) ändern. Welche Freigaben
+  du erteilst, entscheidest du pro Datenart.
+- **Datenquellen:** Die App prüft in Apple Health, welche Geräte oder Apps (zum Beispiel Apple Watch,
+  Oura oder WHOOP) in den letzten Tagen Daten geschrieben haben, und zeigt die Namen dieser Quellen im
+  Profil an. Die Prüfung läuft nur auf deinem Gerät.
+- **Hintergrund-Aktualisierung:** Mit deiner Freigabe weckt iOS die App, wenn neue Schlafdaten in
+  Apple Health ankommen, damit dein Morgen-Briefing zur richtigen Zeit bereitliegt. Auch das läuft
+  nur auf deinem Gerät.
+- **Angaben im Profil:** Vorname, Kontoart (Privat oder Business), gewählte Unverträglichkeiten und
+  Allergene (Laktose, Gluten, Fruktose, Histamin, Sorbit, Nüsse, Erdnüsse, Eier, Soja, Fisch,
+  Krebstiere, Weichtiere, Sellerie, Senf, Sesam, Lupine, Sulfite), Selbsteinschätzung zum Schlaftyp
+  und Ziele, Zeiten zum Aufstehen und Schlafengehen, Einstellungen (zum Beispiel Darstellung und
+  Pause-Modus), Punkte (XP), Serie, Abzeichen, Quests, die heute erledigten Aufgaben und
   Herausforderungen sowie der Chat-Verlauf. Im Prototyp antwortet der Coach mit festen
-  Beispieltexten, deine Eingaben werden dafür nicht an einen KI-Dienst übertragen. Alles liegt nur
-  im geschützten App-Bereich deines Geräts.
+  Beispieltexten, deine Eingaben werden dafür nicht an einen KI-Dienst übertragen. Diese Angaben
+  liegen im geschützten App-Bereich deines Geräts. Nur Name, Punkte und Serie gehen bei einer
+  Anmeldung auch an den Server (siehe Abschnitt 4).
 - **Profilbild (freiwillig):** Das Foto, das du auswählst, wird verkleinert als Datei im
   App-Bereich gespeichert. Die App erhält nur das gewählte Foto, nicht Zugriff auf deine ganze
-  Fotomediathek.
-- **Anmeldung mit Apple (freiwillig):** Apple übergibt der App eine für diese App eindeutige
-  Kennung und, nur bei der ersten Anmeldung und nur wenn du es erlaubst, deinen Vornamen und deine
-  E-Mail-Adresse (auf Wunsch eine Weiterleitungsadresse von Apple). Die App speichert diese Angaben
-  nur auf deinem Gerät. Beim Start prüft sie bei Apple, ob die Anmeldung noch gültig ist. Du kannst
-  dich im Profil jederzeit abmelden. Es entsteht dadurch noch kein Konto beim Anbieter.
-- **Wetter und Pollen (freiwillig):** Wenn du die Funktion einschaltest und iOS dir die Frage nach
-  dem Standort „Beim Verwenden der App“ erlaubst, ruft die App einmalig deinen ungefähren Standort
-  ab. Die Koordinaten werden auf etwa 1 Kilometer gerundet und nicht gespeichert. Mit den
-  gerundeten Koordinaten fragt die App bei **Open-Meteo** (Wetter, Luftqualität, Pollen) und bei
-  **Apple** (Ortsname) an. Dabei fällt technisch deine IP-Adresse beim jeweiligen Dienst an. Das
-  Ergebnis liegt nur im Arbeitsspeicher. Du kannst die Funktion im Profil ausschalten oder den
+  Fotomediathek. Das Foto wird nicht an den Server übertragen.
+- **Essen prüfen (freiwillig):** Wenn du einen Strichcode scannst, nutzt die App die Kamera nur zur
+  Erkennung des Codes auf dem Gerät. Es werden keine Bilder gespeichert. Die Nummer des Strichcodes
+  wird an **Open Food Facts** (openfoodfacts.org, Frankreich) gesendet, um Zutaten und
+  Allergenangaben des Produkts zu laden. Dabei fällt technisch deine IP-Adresse an. Deine
+  Unverträglichkeiten werden nicht übermittelt. Der Abgleich mit deinen Angaben läuft auf dem Gerät
+  nach festen Regeln. Das Ergebnis ist eine Hilfe und kein Ersatz für die Angaben auf der Verpackung.
+- **Wetter, Pollen und Luftqualität (freiwillig):** Wenn du die Funktion einschaltest und iOS dir
+  die Frage nach dem Standort „Beim Verwenden der App“ erlaubst, ruft die App einmalig deinen
+  ungefähren Standort ab. Die Koordinaten werden auf etwa 1 Kilometer gerundet und nicht
+  gespeichert. Mit den gerundeten Koordinaten fragt die App bei **Apple** an: für das Wetter
+  (Apple WeatherKit) und für den Ortsnamen. Dabei fällt technisch deine IP-Adresse an. Pollen und
+  Luftqualität gibt es nur für Deutschland. Die **Pollenflug-Vorhersage** lädt die App als
+  öffentliche Datei vom **Deutschen Wetterdienst (DWD)**. Zu welcher Region du gehörst, bestimmt
+  die App auf deinem Gerät anhand des Bundeslands. Den **Luftqualitätsindex** lädt sie vom
+  **Umweltbundesamt (UBA)**: Sie lädt die Liste der Messstationen, bestimmt auf deinem Gerät die
+  nächste Station und fragt dann nur deren Nummer und das Datum ab. An den DWD und das UBA wird
+  dein Standort nicht übermittelt, beide sehen technisch nur deine IP-Adresse. Die Ergebnisse
+  liegen nur im Arbeitsspeicher. Du kannst die Funktion im Profil ausschalten oder den
   Standortzugriff in den iOS-Einstellungen entziehen.
-- **Mitteilungen:** Erinnerungen und der Hinweis auf offene Aufgaben werden auf dem Gerät geplant.
-  Es gibt keine Push-Nachrichten von einem Server. Die Berechtigung kannst du in den
-  iOS-Einstellungen widerrufen.
+- **Mitteilungen:** Erinnerungen, das Morgen-Briefing und der Hinweis auf offene Aufgaben werden auf
+  dem Gerät geplant. Es gibt keine Push-Nachrichten von einem Server. Die Berechtigung kannst du in
+  den iOS-Einstellungen widerrufen.
 
-## 4. Empfänger
+## 4. Anmeldung mit Apple und SYNQ-Konto (freiwillig)
 
-Eine Weitergabe oder ein Verkauf deiner Daten findet nicht statt. Empfänger sind nur die oben
-genannten Dienste, und nur für die dort beschriebenen Anfragen: Open-Meteo (gerundete Koordinaten
-für Wetter, Luftqualität und Pollen) und Apple (gerundete Koordinaten für den Ortsnamen, Prüfung
-der Anmeldung mit Apple). *[Sitz und Auftragsverarbeitung von Open-Meteo prüfen und ergänzen,
-einschließlich einer möglichen Übermittlung in ein Drittland.]*
+Wenn du dich mit Apple anmeldest, übergibt Apple der App eine für diese App eindeutige Kennung und,
+wenn du es erlaubst, deinen Vornamen und deine E-Mail-Adresse (auf Wunsch eine Weiterleitungsadresse
+von Apple). Die App sendet ein von Apple signiertes Anmelde-Token an unseren Server und legt dort ein
+SYNQ-Konto an. Beim Start prüft sie bei Apple, ob die Anmeldung noch gültig ist.
 
-## 5. Rechtsgrundlagen
+**Auf dem Server gespeichert werden:**
 
-- Bereitstellung der App-Funktionen: Art. 6 Abs. 1 lit. b DSGVO.
-- Gesundheitsdaten (Apple Health, Unverträglichkeiten): Einwilligung nach Art. 9 Abs. 2 lit. a
-  und Art. 6 Abs. 1 lit. a DSGVO, erteilt über die Freigabe in iOS beziehungsweise deine Auswahl in
-  der App. Du kannst sie jederzeit mit Wirkung für die Zukunft widerrufen.
-- Standort, Wetter und Pollen sowie Anmeldung mit Apple: Einwilligung nach Art. 6 Abs. 1 lit. a
-  DSGVO und § 25 Abs. 1 TDDDG, erteilt durch Einschalten der Funktion und die iOS-Freigabe.
+- die Apple-Kennung und die E-Mail-Adresse oder Weiterleitungsadresse aus dem Anmelde-Token,
+- dein Anzeigename (Vorname),
+- deine Punkte (XP) und deine Serie in Tagen,
+- Zeitpunkte der Anmeldung und der Änderungen,
+- technische Protokolle der Anfragen mit IP-Adresse, Zeitpunkt und aufgerufener Funktion. Diese
+  Protokolle dienen der Sicherheit und der Fehlersuche. Sie werden *[Aufbewahrungsdauer noch festlegen]*
+  aufbewahrt.
 
-## 6. Speicherdauer und Löschung
+**Nicht auf den Server übertragen werden:** Werte aus Apple Health (einschließlich EKG), Schlaf,
+Schritte, Akku-Wert, Unverträglichkeiten, Standort, Profilbild und Chat-Verlauf mit dem Coach.
 
-Die Daten bleiben auf deinem Gerät, bis du sie löschst. Im Profil findest du „Alle Daten in der App
-löschen“. Beim Löschen der App verschwinden die App-Daten ebenfalls. Deine Daten in Apple Health
+**Wo der Server steht:** Der Server wird von der Hetzner Online GmbH in Falkenstein (Deutschland)
+betrieben. Mit Hetzner besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO. Die Daten
+verlassen die Europäische Union nicht.
+
+**Konto löschen:** Im Profil findest du „Konto auf dem Server löschen“. Das entfernt dein Profil, deine
+Punkte und alle zugehörigen Daten vom Server. Deine Daten auf dem Gerät bleiben dabei erhalten. Bis zu
+sieben Tage lang können gelöschte Daten noch in den automatischen Sicherungen des Servers liegen und
+werden danach überschrieben. Du kannst dich im Profil jederzeit abmelden. Die Anmeldung beim Server
+endet damit.
+
+## 5. Empfänger
+
+Eine Weitergabe oder ein Verkauf deiner Daten findet nicht statt. Empfänger sind nur die genannten
+Stellen, und nur für die dort beschriebenen Anfragen:
+
+- **Hetzner Online GmbH (Falkenstein):** Betrieb des Servers für das SYNQ-Konto, als
+  Auftragsverarbeiter.
+- **Apple:** gerundete Koordinaten für das Wetter (WeatherKit) und den Ortsnamen sowie die Prüfung
+  der Anmeldung mit Apple. Apple verarbeitet diese Anfragen nach den eigenen
+  Datenschutzbestimmungen (apple.com/legal/privacy).
+- **Open Food Facts:** Nummer des gescannten Strichcodes, ohne deine Angaben zu Unverträglichkeiten.
+- **Deutscher Wetterdienst:** Abruf der öffentlichen Pollenflug-Datei, ohne Standort.
+- **Umweltbundesamt:** Abruf der Stationsliste und der Messwerte einer Station, ohne Standort.
+
+## 6. Rechtsgrundlagen
+
+- Bereitstellung der App-Funktionen und des Kontos: Art. 6 Abs. 1 lit. b DSGVO.
+- Gesundheitsdaten (Apple Health einschließlich EKG-Einstufung, Unverträglichkeiten): Einwilligung
+  nach Art. 9 Abs. 2 lit. a und Art. 6 Abs. 1 lit. a DSGVO, erteilt über die Freigabe in iOS
+  beziehungsweise deine Auswahl in der App. Du kannst sie jederzeit mit Wirkung für die Zukunft
+  widerrufen.
+- Standort, Wetter, Pollen und Luftqualität, Strichcode-Abfrage sowie Anmeldung mit Apple:
+  Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG, erteilt durch Einschalten der
+  Funktion und die iOS-Freigabe.
+- Sicherheitsprotokolle des Servers: berechtigtes Interesse nach Art. 6 Abs. 1 lit. f DSGVO an
+  einem sicheren und stabilen Betrieb.
+
+## 7. Speicherdauer und Löschung
+
+Die Daten auf deinem Gerät bleiben dort, bis du sie löschst. Im Profil findest du „Alle Daten in der
+App löschen“. Beim Löschen der App verschwinden die App-Daten ebenfalls. Deine Daten in Apple Health
 bleiben dabei unberührt. Wenn du auf deinem Gerät das iCloud-Backup eingeschaltet hast, kann Apple
 die App-Daten im Rahmen dieser Sicherung mitsichern. Darauf hat der Anbieter keinen Einfluss.
 
-## 7. Deine Rechte
+Die Daten deines SYNQ-Kontos bleiben auf dem Server, bis du das Konto löschst (siehe Abschnitt 4).
+„Alle Daten in der App löschen“ meldet dich auf dem Server ab, löscht das Konto dort aber nicht.
+Dafür nutzt du „Konto auf dem Server löschen“.
+
+## 8. Deine Rechte
 
 Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17),
 Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch
-(Art. 21) sowie das Recht, erteilte Einwilligungen zu widerrufen. Da die App-Daten nur auf deinem
-Gerät liegen, kannst du sie dort selbst einsehen und löschen. Für alle Fragen erreichst du uns
-unter den Kontaktdaten oben.
+(Art. 21) sowie das Recht, erteilte Einwilligungen zu widerrufen. Die App-Daten auf deinem Gerät
+kannst du dort selbst einsehen und löschen. Für Auskunft über die Daten deines SYNQ-Kontos und alle
+weiteren Fragen erreichst du uns unter den Kontaktdaten oben.
 
 Du hast außerdem das Recht, dich bei einer Aufsichtsbehörde zu beschweren, zum Beispiel bei der
 Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen,
 Kavalleriestraße 2–4, 40213 Düsseldorf.
 
-## 8. Änderungen
+## 9. Änderungen
 
-Wird SYNQ erweitert, zum Beispiel um Konten und Teams auf einem Server oder um einen KI-Dienst für
-den Coach, passen wir diese Erklärung vorher an. Das Datum oben zeigt den aktuellen Stand.
+Wird SYNQ erweitert, zum Beispiel um Teams und Chat zwischen Nutzern, eine Anmeldung mit Google oder
+Microsoft oder einen KI-Dienst für den Coach, passen wir diese Erklärung vorher an. Das Datum oben
+zeigt den aktuellen Stand.
