@@ -85,16 +85,26 @@ zugestimmt hast.
   dem Gerät geplant. Es gibt keine Push-Nachrichten von einem Server. Die Berechtigung kannst du in
   den iOS-Einstellungen widerrufen.
 
-## 4. Anmeldung mit Apple und SYNQ-Konto (freiwillig)
+## 4. Anmeldung mit Apple oder Microsoft und SYNQ-Konto (freiwillig)
 
 Wenn du dich mit Apple anmeldest, übergibt Apple der App eine für diese App eindeutige Kennung und,
 wenn du es erlaubst, deinen Vornamen und deine E-Mail-Adresse (auf Wunsch eine Weiterleitungsadresse
 von Apple). Die App sendet ein von Apple signiertes Anmelde-Token an unseren Server und legt dort ein
 SYNQ-Konto an. Beim Start prüft sie bei Apple, ob die Anmeldung noch gültig ist.
 
+Alternativ kannst du dich mit einem Microsoft-Firmenkonto (Microsoft Entra ID) anmelden. Dazu öffnet die App
+einen Anmeldedialog von Microsoft. Deine Zugangsdaten gibst du nur dort ein, SYNQ erhält sie nicht. Microsoft
+übergibt an unseren Server dein Konto-Token mit Name, E-Mail-Adresse, einer Benutzerkennung und der
+Kennung des Verzeichnisses deines Unternehmens (Mandanten-ID). Microsoft verarbeitet diese Anmeldung nach
+den eigenen Datenschutzbestimmungen (privacy.microsoft.com). Welche Apps sich in Ihrem Unternehmen mit
+Microsoft anmelden dürfen, steuert Ihre IT-Administration.
+
 **Auf dem Server gespeichert werden:**
 
-- die Apple-Kennung und die E-Mail-Adresse oder Weiterleitungsadresse aus dem Anmelde-Token,
+- die Apple-Kennung oder die Microsoft-Kennung und die E-Mail-Adresse oder Weiterleitungsadresse aus dem
+  Anmelde-Token,
+- bei Microsoft-Anmeldung die Mandanten-ID des Unternehmens-Verzeichnisses. Sie dient dazu, dich dem
+  Firmenteam deines Unternehmens zuzuordnen, falls dein Unternehmen das mit uns eingerichtet hat,
 - dein Anzeigename (Vorname),
 - deine Punkte (XP) und deine Serie in Tagen,
 - Zeitpunkte der Anmeldung und der Änderungen,
@@ -122,6 +132,7 @@ Stellen, und nur für die dort beschriebenen Anfragen:
 
 - **Hetzner Online GmbH (Falkenstein):** Betrieb des Servers für das SYNQ-Konto, als
   Auftragsverarbeiter.
+- **Microsoft:** Anmeldung mit einem Microsoft-Firmenkonto (nur, wenn du diese Anmeldung wählst).
 - **Apple:** gerundete Koordinaten für das Wetter (WeatherKit) und den Ortsnamen sowie die Prüfung
   der Anmeldung mit Apple. Apple verarbeitet diese Anfragen nach den eigenen
   Datenschutzbestimmungen (apple.com/legal/privacy).
@@ -136,7 +147,7 @@ Stellen, und nur für die dort beschriebenen Anfragen:
   nach Art. 9 Abs. 2 lit. a und Art. 6 Abs. 1 lit. a DSGVO, erteilt über die Freigabe in iOS
   beziehungsweise deine Auswahl in der App. Du kannst sie jederzeit mit Wirkung für die Zukunft
   widerrufen.
-- Standort, Wetter, Pollen und Luftqualität, Strichcode-Abfrage sowie Anmeldung mit Apple:
+- Standort, Wetter, Pollen und Luftqualität, Strichcode-Abfrage sowie Anmeldung mit Apple oder Microsoft:
   Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG, erteilt durch Einschalten der
   Funktion und die iOS-Freigabe.
 - Sicherheitsprotokolle des Servers: berechtigtes Interesse nach Art. 6 Abs. 1 lit. f DSGVO an
@@ -168,5 +179,5 @@ Kavalleriestraße 2–4, 40213 Düsseldorf.
 ## 9. Änderungen
 
 Wird SYNQ erweitert, zum Beispiel um Teams und Chat zwischen Nutzern, eine Anmeldung mit Google oder
-Microsoft oder einen KI-Dienst für den Coach, passen wir diese Erklärung vorher an. Das Datum oben
+einen KI-Dienst für den Coach, passen wir diese Erklärung vorher an. Das Datum oben
 zeigt den aktuellen Stand.
