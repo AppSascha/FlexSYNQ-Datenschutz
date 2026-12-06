@@ -99,8 +99,8 @@ SYNQ-Konto an. Beim Start prüft sie bei Apple, ob die Anmeldung noch gültig is
 - deine Punkte (XP) und deine Serie in Tagen,
 - Zeitpunkte der Anmeldung und der Änderungen,
 - technische Protokolle der Anfragen mit IP-Adresse, Zeitpunkt und aufgerufener Funktion. Diese
-  Protokolle dienen der Sicherheit und der Fehlersuche. Sie werden *[Aufbewahrungsdauer noch festlegen]*
-  aufbewahrt.
+  Protokolle dienen der Sicherheit und der Fehlersuche. Sie werden 30 Tage
+  aufbewahrt und danach automatisch gelöscht.
 
 **Nicht auf den Server übertragen werden:** Werte aus Apple Health (einschließlich EKG), Schlaf,
 Schritte, Akku-Wert, Unverträglichkeiten, Standort, Profilbild und Chat-Verlauf mit dem Coach.
