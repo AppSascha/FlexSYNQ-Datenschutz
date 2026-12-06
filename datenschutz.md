@@ -4,7 +4,7 @@ title: Datenschutzerklärung – SYNQ
 
 # Datenschutzerklärung – SYNQ (iPhone)
 
-Stand: 06.12.2026 · App-Version 0.1.0 (Build 8)
+Stand: 06.12.2026 · App-Version 0.1.0
 
 ## 1. Verantwortlicher
 
