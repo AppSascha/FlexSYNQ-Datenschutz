@@ -104,13 +104,24 @@ Microsoft anmelden dürfen, steuert Ihre IT-Administration.
 - die Apple-Kennung oder die Microsoft-Kennung und die E-Mail-Adresse oder Weiterleitungsadresse aus dem
   Anmelde-Token,
 - bei Microsoft-Anmeldung die Mandanten-ID des Unternehmens-Verzeichnisses. Sie dient dazu, dich dem
-  Firmenteam deines Unternehmens zuzuordnen, falls dein Unternehmen das mit uns eingerichtet hat,
+  Firmenteam deines Unternehmens zuzuordnen. Gibt es dieses Team noch nicht, legt SYNQ es bei der ersten
+  Anmeldung aus deinem Verzeichnis an (Name nach der E-Mail-Domain der ersten Person),
+- deine Teamzugehörigkeiten, deine Chat-Nachrichten in Teams (Text, Zeitpunkt, Absender) sowie deine
+  Meldungen von Nachrichten und deine Blockierungen anderer Personen,
 - dein Anzeigename (Vorname),
 - deine Punkte (XP) und deine Serie in Tagen,
 - Zeitpunkte der Anmeldung und der Änderungen,
 - technische Protokolle der Anfragen mit IP-Adresse, Zeitpunkt und aufgerufener Funktion. Diese
   Protokolle dienen der Sicherheit und der Fehlersuche. Sie werden 30 Tage
   aufbewahrt und danach automatisch gelöscht.
+
+**Teams und Chat:** In der Liga kannst du Teams nutzen: ein Firmenteam, das bei der Microsoft-Anmeldung
+automatisch entsteht, und private Teams mit Einladungscode. Alle Mitglieder eines Teams sehen deinen
+Anzeigenamen, deine Punkte, deinen Streak und deine Chat-Nachrichten in diesem Team. Das Firmenteam sehen
+nur Mitglieder desselben Microsoft-Verzeichnisses. Du kannst eigene Nachrichten jederzeit löschen,
+Nachrichten anderer melden und Personen blockieren, deren Nachrichten du dann nicht mehr siehst. Gemeldete
+Nachrichten prüfen wir. Dafür können Administratoren der Flexcon IT technisch auf gespeicherte Nachrichten
+zugreifen, und tun das nur zur Prüfung von Meldungen. Gesundheitsdaten werden in Teams nie geteilt.
 
 **Nicht auf den Server übertragen werden:** Werte aus Apple Health (einschließlich EKG), Schlaf,
 Schritte, Akku-Wert, Unverträglichkeiten, Standort, Profilbild und Chat-Verlauf mit dem Coach.
@@ -133,6 +144,7 @@ Stellen, und nur für die dort beschriebenen Anfragen:
 - **Hetzner Online GmbH (Falkenstein):** Betrieb des Servers für das SYNQ-Konto, als
   Auftragsverarbeiter.
 - **Microsoft:** Anmeldung mit einem Microsoft-Firmenkonto (nur, wenn du diese Anmeldung wählst).
+- **Mitglieder deiner Teams:** Anzeigename, Punkte, Streak und Chat-Nachrichten im jeweiligen Team.
 - **Apple:** gerundete Koordinaten für das Wetter (WeatherKit) und den Ortsnamen sowie die Prüfung
   der Anmeldung mit Apple. Apple verarbeitet diese Anfragen nach den eigenen
   Datenschutzbestimmungen (apple.com/legal/privacy).
@@ -142,7 +154,7 @@ Stellen, und nur für die dort beschriebenen Anfragen:
 
 ## 6. Rechtsgrundlagen
 
-- Bereitstellung der App-Funktionen und des Kontos: Art. 6 Abs. 1 lit. b DSGVO.
+- Bereitstellung der App-Funktionen, des Kontos, der Teams und des Chats: Art. 6 Abs. 1 lit. b DSGVO.
 - Gesundheitsdaten (Apple Health einschließlich EKG-Einstufung, Unverträglichkeiten): Einwilligung
   nach Art. 9 Abs. 2 lit. a und Art. 6 Abs. 1 lit. a DSGVO, erteilt über die Freigabe in iOS
   beziehungsweise deine Auswahl in der App. Du kannst sie jederzeit mit Wirkung für die Zukunft
