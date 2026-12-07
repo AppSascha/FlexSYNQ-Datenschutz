@@ -106,7 +106,7 @@ Microsoft anmelden dürfen, steuert Ihre IT-Administration.
 - bei Microsoft-Anmeldung die Mandanten-ID des Unternehmens-Verzeichnisses. Sie dient dazu, dich dem
   Firmenteam deines Unternehmens zuzuordnen. Gibt es dieses Team noch nicht, legt SYNQ es bei der ersten
   Anmeldung aus deinem Verzeichnis an (Name nach der E-Mail-Domain der ersten Person),
-- deine Teamzugehörigkeiten, deine Chat-Nachrichten in Teams (Text, Zeitpunkt, Absender) sowie deine
+- deine Teamzugehörigkeiten, deine Chat-Nachrichten in Teams (Text, Bilder, Zeitpunkt, Absender) sowie deine
   Meldungen von Nachrichten und deine Blockierungen anderer Personen,
 - dein Anzeigename (Vorname),
 - deine Punkte (XP) und deine Serie in Tagen,
@@ -119,7 +119,11 @@ Microsoft anmelden dürfen, steuert Ihre IT-Administration.
 automatisch entsteht, und private Teams mit Einladungscode. Alle Mitglieder eines Teams sehen deinen
 Anzeigenamen, deine Punkte, deinen Streak und deine Chat-Nachrichten in diesem Team. Das Firmenteam sehen
 nur Mitglieder desselben Microsoft-Verzeichnisses. Du kannst eigene Nachrichten jederzeit löschen,
-Nachrichten anderer melden und Personen blockieren, deren Nachrichten du dann nicht mehr siehst. Gemeldete
+Nachrichten anderer melden und Personen blockieren, deren Nachrichten du dann nicht mehr siehst.
+Im Chat kannst du auch Bilder senden. Die App verkleinert jedes Bild vor dem Hochladen und entfernt dabei alle
+Metadaten, auch den Aufnahmeort. Die Bilder liegen in einem privaten Speicher auf dem Server in
+Deutschland und können nur Mitglieder des jeweiligen Teams ansehen. Wenn du eine Nachricht mit Bild
+löschst oder dein Konto löschst, löschen wir auch die Bilder. Gemeldete
 Nachrichten prüfen wir. Dafür können Administratoren der Flexcon IT technisch auf gespeicherte Nachrichten
 zugreifen, und tun das nur zur Prüfung von Meldungen. Gesundheitsdaten werden in Teams nie geteilt.
 
@@ -144,7 +148,7 @@ Stellen, und nur für die dort beschriebenen Anfragen:
 - **Hetzner Online GmbH (Falkenstein):** Betrieb des Servers für das SYNQ-Konto, als
   Auftragsverarbeiter.
 - **Microsoft:** Anmeldung mit einem Microsoft-Firmenkonto (nur, wenn du diese Anmeldung wählst).
-- **Mitglieder deiner Teams:** Anzeigename, Punkte, Streak und Chat-Nachrichten im jeweiligen Team.
+- **Mitglieder deiner Teams:** Anzeigename, Punkte, Streak, Chat-Nachrichten und Bilder im jeweiligen Team.
 - **Apple:** gerundete Koordinaten für das Wetter (WeatherKit) und den Ortsnamen sowie die Prüfung
   der Anmeldung mit Apple. Apple verarbeitet diese Anfragen nach den eigenen
   Datenschutzbestimmungen (apple.com/legal/privacy).
