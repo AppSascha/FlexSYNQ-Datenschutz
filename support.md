@@ -74,9 +74,14 @@ Wichtig: Danach können sich nur zugewiesene Personen anmelden. Alle anderen seh
 
 Bedingter Zugriff, Multifaktor-Authentifizierung und Ihre übrigen Richtlinien gelten wie bei anderen Anwendungen.
 
-### Schritt 4 (optional): Firmenteam in SYNQ
+### Schritt 4: Das Firmenteam entsteht automatisch
 
-Wenn alle Mitarbeitenden Ihrer Organisation automatisch in einem gemeinsamen Team in SYNQ landen sollen, schreiben Sie uns den Firmennamen und Ihre **Verzeichnis-ID (Mandanten-ID)** (Entra Admin Center › Übersicht; siehe Kontakt). Wir richten das Firmenteam ein. Die Zuordnung erfolgt über die Mandanten-ID aus dem von Microsoft signierten Anmelde-Token, nicht über die E-Mail-Adresse. Ohne diese Einrichtung können Mitarbeitende SYNQ mit dem Firmenkonto nutzen, gehören aber keinem Firmenteam an.
+Sie müssen dafür nichts einrichten. Meldet sich die erste Person Ihrer Organisation mit Microsoft an, legt SYNQ für Ihr Verzeichnis ein **Firmenteam** an. Der Name ist die E-Mail-Domain dieser Person, zum Beispiel `firma.de`. Jede weitere Person, die sich erstmals anmeldet, wird in dieses Team aufgenommen. Die Zuordnung erfolgt über die **Verzeichnis-ID (Mandanten-ID)** aus dem von Microsoft signierten Anmelde-Token, nicht über die E-Mail-Adresse. Das Team sehen nur Personen Ihres eigenen Verzeichnisses.
+
+Im Team sehen alle Mitglieder Anzeigename, Punkte, Streak und die Chat-Nachrichten. Gesundheitsdaten werden nie geteilt.
+
+- **Team umbenennen oder kein Firmenteam wünschen:** Schreiben Sie uns (siehe Kontakt). Wir benennen es um oder schalten die automatische Aufnahme für Ihr Verzeichnis ab.
+- **Nur bestimmte Personen zulassen:** Setzen Sie in Schritt 3 „Zuweisung erforderlich“ auf „Ja“. Dann können sich nur zugewiesene Personen anmelden und damit ins Team kommen.
 
 ### Zugriff wieder entziehen
 
